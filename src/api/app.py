@@ -3,6 +3,8 @@
 Run from the repository root:
     python scripts/run_api.py
 """
+import utils.transport
+import utils.session
 from flask import Flask, jsonify
 
 from src.api.connections import open_mongo_store, open_sql_store
