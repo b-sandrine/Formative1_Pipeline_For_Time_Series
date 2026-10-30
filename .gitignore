@@ -1,6 +1,4 @@
 # Secrets: real credentials live in .env, only .env.example is committed
-.env
-.env.*
 !.env.example
 
 # Python
@@ -14,3 +12,5 @@ __pycache__/
 .DS_Store
 
 dataset/household_power_consumption.txt
+config.bat
+node_modules
